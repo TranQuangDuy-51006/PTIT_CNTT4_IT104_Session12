@@ -1,0 +1,33 @@
+.editBtn {
+  padding: 10px;
+  border: 1px solid rgb(199, 199, 199);
+}
+
+.deleteBtn {
+  padding: 10px;
+  border: 1px solid rgb(199, 199, 199);
+  background-color: red;
+  color: #fff;
+  margin-left: 20px;
+}
+
+th {
+  padding: 20px 20px;
+  background-color: rgba(0, 225, 255, 0.089);
+}
+
+td {
+  padding: 10px 20px;
+}
+
+table,
+th,
+td {
+  border: 1px solid black;
+  border-collapse: collapse;
+}
+
+.table {
+  border-radius: 10px;
+  border: 1px solid black;
+}
